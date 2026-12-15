@@ -20,10 +20,10 @@ Stored on your device with `chrome.storage.local` only:
 - if you buy Pro: your license key, its activation ID, and the time of the last license check.
 
 ## The only network request
-If you choose to activate Pro, the extension sends your **license key** and the name "FinSheet Clean Chrome"
-to LemonSqueezy's license API (`api.lemonsqueezy.com`) to activate, check (about once a day), or deactivate it.
-No table data, URLs, or personal details are included. LemonSqueezy handles payments and license records under its
-own privacy policy: https://www.lemonsqueezy.com/privacy. Free users make no network requests.
+If you choose to activate Pro, the extension sends your **license key** and the label "FinSheet Clean Chrome"
+to Polar's license API (`api.polar.sh`) to activate, check (about once a day), or deactivate it.
+No table data, URLs, or personal details are included. Polar (polar.sh) handles payments and license records under its
+own privacy policy: https://polar.sh/legal/privacy. Free users make no network requests.
 
 ## Optional permission
 Some sites show their tables inside embedded frames from another domain. In that case the extension can ask
