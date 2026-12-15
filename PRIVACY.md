@@ -36,4 +36,4 @@ at any time in `chrome://extensions`.
 - `clipboardWrite` — the "Copy for Google Sheets" button.
 
 ## Contact
-Questions: add your support email or website here before publishing.
+Questions: finsheet.clean@gmail.com
